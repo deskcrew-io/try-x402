@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1/try-x402/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/try-x402?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
-  <a href="https://github.com/webmilmind1/try-x402"><img src="https://img.shields.io/github/license/webmilmind1/try-x402?style=flat&label=License&color=e3a82b" alt="License"></a>
+  <a href="https://github.com/deskcrew-io/try-x402/stargazers"><img src="https://img.shields.io/github/stars/deskcrew-io/try-x402?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/deskcrew-io/try-x402"><img src="https://img.shields.io/github/license/deskcrew-io/try-x402?style=flat&label=License&color=e3a82b" alt="License"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@
   <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="Watch on YouTube"></a>
 </p>
 
-<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<p align="center">
+  <a href="https://github.com/deskcrew-io/try-x402"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star this repository. One click helps other small teams find us." width="640"></a>
+</p>
 <!-- deskcrew-header:end -->
 
 Pay a real HTTP 402 endpoint from your terminal, in about a minute.
@@ -50,7 +52,7 @@ npx try-x402
 Without a key it generates a throwaway wallet, which by definition has no money, so
 it will tell you that and stop rather than wait around.
 
-![try-x402 reading the payment terms of a live x402 endpoint](https://raw.githubusercontent.com/webmilmind1/try-x402/main/demo.gif)
+![try-x402 reading the payment terms of a live x402 endpoint](https://raw.githubusercontent.com/deskcrew-io/try-x402/main/demo.gif)
 
 ## Safety
 
